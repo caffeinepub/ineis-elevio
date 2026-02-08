@@ -1,0 +1,119 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-frontend-to-be-a-public-fashion-store-website-branded-as-ineis-elevio-remove-crypto-mining-dashboard-positioning-copy-and-visuals-from-user-facing-pages",
+      "featureTitle": "Update the frontend to be a public fashion store website branded as “Ineis Elevio” (remove crypto mining dashboard positioning, copy, and visuals from user-facing pages).",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/components/layout/AppHeader.tsx",
+        "frontend/src/components/layout/AppLayout.tsx",
+        "frontend/src/components/legal/DisclaimerDialog.tsx",
+        "frontend/src/pages/DashboardPage.tsx",
+        "frontend/src/pages/LandingPage.tsx",
+        "frontend/src/pages/RigDetailPage.tsx",
+        "frontend/src/pages/RigFormPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-replace-the-current-authentication-gated-routing-with-public-routes-suitable-for-a-small-fashion-store-site-including-at-minimum-home-collection-product-list-product-details-about-and-contact-pages",
+      "featureTitle": "Replace the current authentication-gated routing with public routes suitable for a small fashion store site, including at minimum: Home, Collection (product list), Product Details, About, and Contact pages.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AboutPage.tsx",
+        "frontend/src/pages/CollectionPage.tsx",
+        "frontend/src/pages/ContactPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/ProductDetailsPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-simple-product-catalog-using-local-static-frontend-data-no-external-database-and-render-it-on-the-collection-page-and-product-details-page-name-price-image-short-description-and-optional-category-tags",
+      "featureTitle": "Implement a simple product catalog using local/static frontend data (no external database), and render it on the Collection page and Product Details page (name, price, image, short description, and optional category/tags).",
+      "files": [
+        "frontend/src/components/products/ProductCard.tsx",
+        "frontend/src/data/products.ts",
+        "frontend/src/pages/CollectionPage.tsx",
+        "frontend/src/pages/ProductDetailsPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-cohesive-fashion-forward-visual-theme-colors-typography-spacing-and-layout-appropriate-for-a-boutique-brand-and-apply-it-consistently-across-all-pages-avoid-blue-purple-as-the-dominant-palette",
+      "featureTitle": "Create a cohesive fashion-forward visual theme (colors, typography, spacing, and layout) appropriate for a boutique brand, and apply it consistently across all pages (avoid blue/purple as the dominant palette).",
+      "files": [
+        "frontend/src/components/layout/AppHeader.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-generated-static-brand-and-merchandising-imagery-for-the-ineis-elevio-site-and-render-them-from-frontend-static-assets-do-not-serve-generated-images-via-the-backend",
+      "featureTitle": "Add generated static brand and merchandising imagery for the Ineis Elevio site and render them from frontend static assets (do not serve generated images via the backend).",
+      "files": [
+        "frontend/src/components/layout/AppHeader.tsx",
+        "frontend/src/data/products.ts",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

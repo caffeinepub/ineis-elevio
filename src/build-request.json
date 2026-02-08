@@ -1,0 +1,135 @@
+{
+  "kind": "build_request",
+  "title": "Convert app into a fashion store website for 'Ineis Elevio'",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "text": "Update the frontend to be a public fashion store website branded as “Ineis Elevio” (remove crypto mining dashboard positioning, copy, and visuals from user-facing pages).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "make an website for my fashion store named ineis elevio"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visiting the app shows a public fashion store website branded as “Ineis Elevio”.",
+        "No user-facing text references crypto mining, rigs, hashrate, energy cost calculators, or mining disclaimers.",
+        "Brand name “Ineis Elevio” appears in the header and page titles where appropriate."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Replace the current authentication-gated routing with public routes suitable for a small fashion store site, including at minimum: Home, Collection (product list), Product Details, About, and Contact pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "make an website for my fashion store named ineis elevio"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The router provides public navigation to: Home, Collection, About, and Contact.",
+        "A product list page links to a product detail page for each product.",
+        "No Internet Identity login is required to browse the site."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Implement a simple product catalog using local/static frontend data (no external database), and render it on the Collection page and Product Details page (name, price, image, short description, and optional category/tags).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "make an website for my fashion store named ineis elevio"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Collection page renders a grid/list of products from a local data source in the frontend.",
+        "Each product card shows at least: image, name, and price.",
+        "Product details page shows at least: larger image, name, price, and description."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Create a cohesive fashion-forward visual theme (colors, typography, spacing, and layout) appropriate for a boutique brand, and apply it consistently across all pages (avoid blue/purple as the dominant palette).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "make an website for my fashion store named ineis elevio"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Pages share consistent typography scale, spacing rhythm, and component styling.",
+        "Primary palette is not dominantly blue or purple.",
+        "Header, buttons, cards, and section layouts look visually unified across the site."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Add generated static brand and merchandising imagery for the Ineis Elevio site and render them from frontend static assets (do not serve generated images via the backend).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "make an website for my fashion store named ineis elevio"
+        ]
+      },
+      "acceptanceCriteria": [
+        "New images exist under frontend/public/assets/generated and are referenced by the Home/Collection/Product pages.",
+        "The site no longer displays the existing mining-themed images (e.g., mining-logo/mining-hero) on any public page."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend immutablePaths must not be edited: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui",
+    "Backend must remain a single Motoko actor in backend/main.mo (no additional backend services).",
+    "Do not add external databases or third-party auth providers; keep the site functional with static/local frontend data for products."
+  ],
+  "nonGoals": [
+    "Implementing e-commerce checkout, payments, or order management",
+    "Implementing real-time inventory, shipping integrations, or external CMS/database",
+    "Adding third-party authentication (anything beyond Internet Identity)",
+    "Building an admin portal for product management (can be requested separately)"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Minimal luxury fashion wordmark logo on transparent background (ineis-elevio-logo.dim_512x512.png)",
+      "Wide hero banner illustration/photo-style graphic with elegant neutral fashion aesthetic (ineis-elevio-hero.dim_1600x600.png)",
+      "Seamless subtle textile pattern background (ineis-elevio-pattern.dim_1200x800.png)",
+      "Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-01.dim_800x1000.png)",
+      "Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-02.dim_800x1000.png)",
+      "Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-03.dim_800x1000.png)",
+      "Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-04.dim_800x1000.png)",
+      "Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-05.dim_800x1000.png)",
+      "Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-06.dim_800x1000.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [
+      "Create a public fashion store website for the brand 'Ineis Elevio'."
+    ],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Use English for user-facing text."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

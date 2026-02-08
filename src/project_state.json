@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Website project: create a website for the user's fashion store named Ineis Elevio.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Minimal luxury fashion wordmark logo on transparent background (ineis-elevio-logo.dim_512x512.png)\n- Wide hero banner illustration/photo-style graphic with elegant neutral fashion aesthetic (ineis-elevio-hero.dim_1600x600.png)\n- Seamless subtle textile pattern background (ineis-elevio-pattern.dim_1200x800.png)\n- Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-01.dim_800x1000.png)\n- Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-02.dim_800x1000.png)\n- Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-03.dim_800x1000.png)\n- Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-04.dim_800x1000.png)\n- Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-05.dim_800x1000.png)\n- Studio product placeholder image: apparel flatlay / minimalist mannequin style (ineis-elevio-product-06.dim_800x1000.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-crypto-mining-dashboard-app-that-lets-a-user-sign-in-with-internet-identity-and-manage-their-own-saved-mining-setups-no-shared-public-data",
+      "title": "Create a crypto mining dashboard app that lets a user sign in with Internet Identity and manage their own saved mining setups (no shared public data).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-frontend-screens-for-managing-rigs-list-view-create-edit-form-and-a-rig-detail-view-with-calculated-profitability-outputs",
+      "title": "Build frontend screens for managing rigs: list view, create/edit form, and a rig detail view with calculated profitability outputs.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-profitability-simulator-that-computes-and-displays-daily-weekly-monthly-energy-cost-estimated-revenue-estimated-profit-and-break-even-time-allow-the-user-to-input-coin-price-and-expected-daily-coin-yield-or-expected-daily-revenue-per-rig",
+      "title": "Add a profitability simulator that computes and displays: daily/weekly/monthly energy cost, estimated revenue, estimated profit, and break-even time; allow the user to input coin price and expected daily coin yield (or expected daily revenue) per rig.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-informational-landing-page-section-that-clearly-states-this-is-a-mining-profitability-tracker-simulator-and-does-not-perform-actual-cryptocurrency-mining-in-the-browser-or-on-the-internet-computer",
+      "title": "Add an informational landing page section that clearly states this is a mining profitability tracker/simulator and does not perform actual cryptocurrency mining in the browser or on the Internet Computer.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-distinct-visual-theme-for-the-app-colors-typography-spacing-and-layout-and-use-it-consistently-across-landing-dashboard-forms-and-detail-views-avoid-blue-purple-as-the-dominant-palette",
+      "title": "Apply a coherent, distinct visual theme for the app (colors, typography, spacing, and layout) and use it consistently across landing, dashboard, forms, and detail views (avoid blue/purple as the dominant palette).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-required-static-images-for-branding-visual-identity-and-render-them-from-frontend-static-assets-do-not-serve-generated-images-via-the-backend",
+      "title": "Generate and include required static images for branding/visual identity and render them from frontend static assets (do not serve generated images via the backend).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-frontend-to-be-a-public-fashion-store-website-branded-as-ineis-elevio-remove-crypto-mining-dashboard-positioning-copy-and-visuals-from-user-facing-pages",
+      "title": "Update the frontend to be a public fashion store website branded as “Ineis Elevio” (remove crypto mining dashboard positioning, copy, and visuals from user-facing pages).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-authentication-gated-routing-with-public-routes-suitable-for-a-small-fashion-store-site-including-at-minimum-home-collection-product-list-product-details-about-and-contact-pages",
+      "title": "Replace the current authentication-gated routing with public routes suitable for a small fashion store site, including at minimum: Home, Collection (product list), Product Details, About, and Contact pages.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-simple-product-catalog-using-local-static-frontend-data-no-external-database-and-render-it-on-the-collection-page-and-product-details-page-name-price-image-short-description-and-optional-category-tags",
+      "title": "Implement a simple product catalog using local/static frontend data (no external database), and render it on the Collection page and Product Details page (name, price, image, short description, and optional category/tags).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-cohesive-fashion-forward-visual-theme-colors-typography-spacing-and-layout-appropriate-for-a-boutique-brand-and-apply-it-consistently-across-all-pages-avoid-blue-purple-as-the-dominant-palette",
+      "title": "Create a cohesive fashion-forward visual theme (colors, typography, spacing, and layout) appropriate for a boutique brand, and apply it consistently across all pages (avoid blue/purple as the dominant palette).",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-brand-and-merchandising-imagery-for-the-ineis-elevio-site-and-render-them-from-frontend-static-assets-do-not-serve-generated-images-via-the-backend",
+      "title": "Add generated static brand and merchandising imagery for the Ineis Elevio site and render them from frontend static assets (do not serve generated images via the backend).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-4",
+      "summary": "Create a website for the fashion store 'Ineis Elevio'.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Ineis Elevio",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

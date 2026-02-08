@@ -1,0 +1,170 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T09:00:51.096Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 5,
+    "implemented": 5,
+    "items": [
+      {
+        "id": "REQ-10",
+        "summary": "Implement a simple product catalog using local/static frontend data (no external database), and render it on the Collection page and Product Details page (name, price, image, short description, and optional category/tags).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/data/products.ts",
+          "frontend/src/components/products/ProductCard.tsx",
+          "frontend/src/pages/CollectionPage.tsx",
+          "frontend/src/pages/ProductDetailsPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/data/products.ts",
+          "frontend/src/components/products/ProductCard.tsx",
+          "frontend/src/pages/CollectionPage.tsx",
+          "frontend/src/pages/ProductDetailsPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Create a cohesive fashion-forward visual theme (colors, typography, spacing, and layout) appropriate for a boutique brand, and apply it consistently across all pages (avoid blue/purple as the dominant palette).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/layout/AppHeader.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/layout/AppHeader.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Add generated static brand and merchandising imagery for the Ineis Elevio site and render them from frontend static assets (do not serve generated images via the backend).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/ineis-elevio-logo.dim_512x512.png",
+          "frontend/public/assets/generated/ineis-elevio-hero.dim_1600x600.png",
+          "frontend/public/assets/generated/ineis-elevio-pattern.dim_1200x800.png",
+          "frontend/public/assets/generated/ineis-elevio-product-01.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-02.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-03.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-04.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-05.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-06.dim_800x1000.png",
+          "frontend/public/assets/generated/mining-logo.dim_512x512.png",
+          "frontend/public/assets/generated/mining-hero.dim_1600x600.png",
+          "frontend/src/pages/HomePage.tsx",
+          "frontend/src/components/layout/AppHeader.tsx",
+          "frontend/src/data/products.ts"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/ineis-elevio-logo.dim_512x512.png",
+          "frontend/public/assets/generated/ineis-elevio-hero.dim_1600x600.png",
+          "frontend/public/assets/generated/ineis-elevio-pattern.dim_1200x800.png",
+          "frontend/public/assets/generated/ineis-elevio-product-01.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-02.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-03.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-04.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-05.dim_800x1000.png",
+          "frontend/public/assets/generated/ineis-elevio-product-06.dim_800x1000.png",
+          "frontend/public/assets/generated/mining-logo.dim_512x512.png",
+          "frontend/public/assets/generated/mining-hero.dim_1600x600.png",
+          "frontend/src/pages/HomePage.tsx",
+          "frontend/src/components/layout/AppHeader.tsx",
+          "frontend/src/data/products.ts"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Update the frontend to be a public fashion store website branded as “Ineis Elevio” (remove crypto mining dashboard positioning, copy, and visuals from user-facing pages).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/index.html",
+          "frontend/src/components/layout/AppHeader.tsx",
+          "frontend/src/components/layout/AppLayout.tsx",
+          "frontend/src/pages/LandingPage.tsx",
+          "frontend/src/pages/DashboardPage.tsx",
+          "frontend/src/pages/RigDetailPage.tsx",
+          "frontend/src/pages/RigFormPage.tsx",
+          "frontend/src/components/legal/DisclaimerDialog.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/index.html",
+          "frontend/src/components/layout/AppHeader.tsx",
+          "frontend/src/components/layout/AppLayout.tsx",
+          "frontend/src/pages/LandingPage.tsx",
+          "frontend/src/pages/DashboardPage.tsx",
+          "frontend/src/pages/RigDetailPage.tsx",
+          "frontend/src/pages/RigFormPage.tsx",
+          "frontend/src/components/legal/DisclaimerDialog.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Replace the current authentication-gated routing with public routes suitable for a small fashion store site, including at minimum: Home, Collection (product list), Product Details, About, and Contact pages.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/HomePage.tsx",
+          "frontend/src/pages/CollectionPage.tsx",
+          "frontend/src/pages/ProductDetailsPage.tsx",
+          "frontend/src/pages/AboutPage.tsx",
+          "frontend/src/pages/ContactPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/HomePage.tsx",
+          "frontend/src/pages/CollectionPage.tsx",
+          "frontend/src/pages/ProductDetailsPage.tsx",
+          "frontend/src/pages/AboutPage.tsx",
+          "frontend/src/pages/ContactPage.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.html",
+    "frontend/public/assets/generated/ineis-elevio-hero.dim_1600x600.png",
+    "frontend/public/assets/generated/ineis-elevio-logo.dim_512x512.png",
+    "frontend/public/assets/generated/ineis-elevio-pattern.dim_1200x800.png",
+    "frontend/public/assets/generated/ineis-elevio-product-01.dim_800x1000.png",
+    "frontend/public/assets/generated/ineis-elevio-product-02.dim_800x1000.png",
+    "frontend/public/assets/generated/ineis-elevio-product-03.dim_800x1000.png",
+    "frontend/public/assets/generated/ineis-elevio-product-04.dim_800x1000.png",
+    "frontend/public/assets/generated/ineis-elevio-product-05.dim_800x1000.png",
+    "frontend/public/assets/generated/ineis-elevio-product-06.dim_800x1000.png",
+    "frontend/public/assets/generated/mining-hero.dim_1600x600.png",
+    "frontend/public/assets/generated/mining-logo.dim_512x512.png",
+    "frontend/src/App.tsx",
+    "frontend/src/components/layout/AppHeader.tsx",
+    "frontend/src/components/layout/AppLayout.tsx",
+    "frontend/src/components/legal/DisclaimerDialog.tsx",
+    "frontend/src/components/products/ProductCard.tsx",
+    "frontend/src/data/products.ts",
+    "frontend/src/index.css",
+    "frontend/src/pages/AboutPage.tsx",
+    "frontend/src/pages/CollectionPage.tsx",
+    "frontend/src/pages/ContactPage.tsx",
+    "frontend/src/pages/DashboardPage.tsx",
+    "frontend/src/pages/HomePage.tsx",
+    "frontend/src/pages/LandingPage.tsx",
+    "frontend/src/pages/ProductDetailsPage.tsx",
+    "frontend/src/pages/RigDetailPage.tsx",
+    "frontend/src/pages/RigFormPage.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

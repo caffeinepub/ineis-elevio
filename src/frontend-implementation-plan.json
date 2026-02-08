@@ -1,0 +1,236 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Ineis Elevio – Public Fashion Store Frontend Conversion",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "summary": "Rebrand the app UI as the public fashion store website “Ineis Elevio” and remove mining/crypto dashboard positioning from all user-facing pages.",
+      "acceptanceCriteria": [
+        "Visiting the app shows a public fashion store website branded as “Ineis Elevio”.",
+        "No user-facing text references crypto mining, rigs, hashrate, energy cost calculators, or mining disclaimers.",
+        "Brand name “Ineis Elevio” appears in the header and page titles where appropriate."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the document title/meta copy to match the Ineis Elevio fashion store branding and remove mining-related wording."
+        },
+        {
+          "path": "frontend/src/components/layout/AppHeader.tsx",
+          "operation": "modify",
+          "description": "Replace CryptoRig branding (logo/title/subtitle/icons) with “Ineis Elevio” branding, and convert the header into a public store navigation header (no login-required UI). Use shadcn-ui primitives already in the project where helpful (e.g., Button) for consistent styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/layout/AppLayout.tsx",
+          "operation": "modify",
+          "description": "Update layout/footer to boutique store tone (remove mining disclaimer entry points and any mining-related footer copy). Use shadcn-ui components already in the project where helpful; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "delete",
+          "description": "Remove the mining-themed landing page (sign-in hero/features/disclaimer) so it cannot appear as a public-facing view."
+        },
+        {
+          "path": "frontend/src/pages/DashboardPage.tsx",
+          "operation": "delete",
+          "description": "Remove the mining rigs dashboard page to eliminate mining-focused user-facing content."
+        },
+        {
+          "path": "frontend/src/pages/RigDetailPage.tsx",
+          "operation": "delete",
+          "description": "Remove the mining rig detail page to eliminate mining-focused user-facing content."
+        },
+        {
+          "path": "frontend/src/pages/RigFormPage.tsx",
+          "operation": "delete",
+          "description": "Remove the mining rig create/edit form page to eliminate mining-focused user-facing content."
+        },
+        {
+          "path": "frontend/src/components/legal/DisclaimerDialog.tsx",
+          "operation": "delete",
+          "description": "Remove the mining disclaimer dialog so no mining disclaimer content is present on the public site."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Replace authentication-gated routing with public routes for Home, Collection, Product Details, About, and Contact pages.",
+      "acceptanceCriteria": [
+        "The router provides public navigation to: Home, Collection, About, and Contact.",
+        "A product list page links to a product detail page for each product.",
+        "No Internet Identity login is required to browse the site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Remove authentication gating (no Internet Identity required to browse) and replace existing mining routes with public routes: Home (/), Collection (/collection), Product Details (/products/$productId), About (/about), Contact (/contact). Ensure each new page is registered in the TanStack Router tree."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create the public Home page for Ineis Elevio (hero + featured products/collection CTA). Use shadcn-ui components (e.g., Card, Button) for cohesive UI; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/CollectionPage.tsx",
+          "operation": "create",
+          "description": "Create the public Collection (product list) page that renders the local catalog as a grid/list and links each item to its Product Details route. Use shadcn-ui components (e.g., Card, Button) for product cards and layout; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/ProductDetailsPage.tsx",
+          "operation": "create",
+          "description": "Create the public Product Details page that reads the router param and renders the matching product (image, name, price, description). Use shadcn-ui components where appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "create",
+          "description": "Create the public About page describing the Ineis Elevio brand story in English, aligned with the boutique visual theme. Use shadcn-ui components for content sections if helpful; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "create",
+          "description": "Create the public Contact page with a simple non-submitting contact form UI (non-goal: no backend messaging) and/or contact details. Use shadcn-ui form components where appropriate; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement a simple static/local product catalog and render it on Collection and Product Details pages.",
+      "acceptanceCriteria": [
+        "Collection page renders a grid/list of products from a local data source in the frontend.",
+        "Each product card shows at least: image, name, and price.",
+        "Product details page shows at least: larger image, name, price, and description."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/data/products.ts",
+          "operation": "create",
+          "description": "Add a local/static product catalog for Ineis Elevio including id/slug, name, price, image path, short description, and optional category/tags. Reference generated image assets under frontend/public/assets/generated."
+        },
+        {
+          "path": "frontend/src/components/products/ProductCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable ProductCard component that displays product image, name, and price and supports navigation to Product Details. Use shadcn-ui components (e.g., Card, Button) for consistent styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/CollectionPage.tsx",
+          "operation": "modify",
+          "description": "Wire the local catalog from frontend/src/data/products.ts into the Collection UI and render a product grid/list using ProductCard. Use shadcn-ui layout primitives as appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/ProductDetailsPage.tsx",
+          "operation": "modify",
+          "description": "Load the matching product from frontend/src/data/products.ts using the router param and render the larger image, name, price, and description, plus optional category/tags. Use shadcn-ui components for consistent presentation; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Create and apply a cohesive fashion-forward visual theme (neutral, boutique-appropriate; not dominantly blue/purple) across all pages.",
+      "acceptanceCriteria": [
+        "Pages share consistent typography scale, spacing rhythm, and component styling.",
+        "Primary palette is not dominantly blue or purple.",
+        "Header, buttons, cards, and section layouts look visually unified across the site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Adjust global theme tokens (CSS variables), typography defaults, and background styling to a neutral/luxury boutique palette (avoid dominant blue/purple) and ensure consistent spacing/typography across pages."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Align Tailwind theme configuration (if needed) with the updated boutique palette/typography so shadcn-ui components and page layouts render consistently site-wide. Verify shadcn-ui configuration expectations before implementing."
+        },
+        {
+          "path": "frontend/src/components/layout/AppHeader.tsx",
+          "operation": "modify",
+          "description": "Update header spacing/typography/nav styling to match the new boutique theme consistently across all pages. Use shadcn-ui Button and other existing UI primitives where appropriate; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Add and reference generated static brand/merchandising images from frontend public assets, and remove mining-themed images from public pages.",
+      "acceptanceCriteria": [
+        "New images exist under frontend/public/assets/generated and are referenced by the Home/Collection/Product pages.",
+        "The site no longer displays the existing mining-themed images (e.g., mining-logo/mining-hero) on any public page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated Ineis Elevio wordmark logo image to static assets and use it in the header. (Static asset; do not serve via backend.)"
+        },
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-hero.dim_1600x600.png",
+          "operation": "create",
+          "description": "Add the generated Ineis Elevio hero banner image to static assets and use it on the Home page. (Static asset; do not serve via backend.)"
+        },
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-pattern.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated Ineis Elevio subtle textile pattern image to static assets and use it as a background motif (e.g., Home/Collection sections). (Static asset; do not serve via backend.)"
+        },
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-product-01.dim_800x1000.png",
+          "operation": "create",
+          "description": "Add generated product placeholder image #01 to static assets and reference it from the local product catalog."
+        },
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-product-02.dim_800x1000.png",
+          "operation": "create",
+          "description": "Add generated product placeholder image #02 to static assets and reference it from the local product catalog."
+        },
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-product-03.dim_800x1000.png",
+          "operation": "create",
+          "description": "Add generated product placeholder image #03 to static assets and reference it from the local product catalog."
+        },
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-product-04.dim_800x1000.png",
+          "operation": "create",
+          "description": "Add generated product placeholder image #04 to static assets and reference it from the local product catalog."
+        },
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-product-05.dim_800x1000.png",
+          "operation": "create",
+          "description": "Add generated product placeholder image #05 to static assets and reference it from the local product catalog."
+        },
+        {
+          "path": "frontend/public/assets/generated/ineis-elevio-product-06.dim_800x1000.png",
+          "operation": "create",
+          "description": "Add generated product placeholder image #06 to static assets and reference it from the local product catalog."
+        },
+        {
+          "path": "frontend/public/assets/generated/mining-logo.dim_512x512.png",
+          "operation": "delete",
+          "description": "Remove the mining-themed logo from static assets so it cannot appear on any public page."
+        },
+        {
+          "path": "frontend/public/assets/generated/mining-hero.dim_1600x600.png",
+          "operation": "delete",
+          "description": "Remove the mining-themed hero image from static assets so it cannot appear on any public page."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Reference frontend/public/assets/generated/ineis-elevio-hero.dim_1600x600.png and optionally frontend/public/assets/generated/ineis-elevio-pattern.dim_1200x800.png in the Home page UI (static assets only)."
+        },
+        {
+          "path": "frontend/src/components/layout/AppHeader.tsx",
+          "operation": "modify",
+          "description": "Reference frontend/public/assets/generated/ineis-elevio-logo.dim_512x512.png in the header brand block and ensure no mining images are referenced. Use shadcn-ui components where appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/data/products.ts",
+          "operation": "modify",
+          "description": "Point catalog product image fields at the new generated product placeholders: frontend/public/assets/generated/ineis-elevio-product-01.dim_800x1000.png through frontend/public/assets/generated/ineis-elevio-product-06.dim_800x1000.png."
+        }
+      ]
+    }
+  ]
+}

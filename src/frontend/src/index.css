@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0rem;
+        /* Elegant neutral fashion palette - light mode */
+        --background: 0.98 0.005 90;
+        --foreground: 0.20 0.01 280;
+        --card: 1 0 0;
+        --card-foreground: 0.20 0.01 280;
+        --popover: 1 0 0;
+        --popover-foreground: 0.20 0.01 280;
+        --primary: 0.25 0.015 280;
+        --primary-foreground: 0.98 0.005 90;
+        --secondary: 0.88 0.008 70;
+        --secondary-foreground: 0.25 0.015 280;
+        --muted: 0.92 0.005 80;
+        --muted-foreground: 0.50 0.01 280;
+        --accent: 0.65 0.025 20;
+        --accent-foreground: 0.98 0.005 90;
+        --destructive: 0.55 0.20 15;
+        --destructive-foreground: 0.98 0 0;
+        --border: 0.85 0.008 280;
+        --input: 0.85 0.008 280;
+        --ring: 0.25 0.015 280;
+        --chart-1: 0.60 0.02 280;
+        --chart-2: 0.55 0.018 20;
+        --chart-3: 0.70 0.015 70;
+        --chart-4: 0.45 0.012 280;
+        --chart-5: 0.75 0.02 90;
+    }
+
+    .dark {
+        /* Elegant neutral fashion palette - dark mode */
+        --background: 0.15 0.01 280;
+        --foreground: 0.95 0.005 90;
+        --card: 0.18 0.012 280;
+        --card-foreground: 0.95 0.005 90;
+        --popover: 0.16 0.012 280;
+        --popover-foreground: 0.95 0.005 90;
+        --primary: 0.88 0.008 70;
+        --primary-foreground: 0.20 0.01 280;
+        --secondary: 0.25 0.015 280;
+        --secondary-foreground: 0.92 0.005 80;
+        --muted: 0.28 0.012 280;
+        --muted-foreground: 0.65 0.01 280;
+        --accent: 0.60 0.025 20;
+        --accent-foreground: 0.95 0.005 90;
+        --destructive: 0.58 0.22 15;
+        --destructive-foreground: 0.95 0 0;
+        --border: 0.30 0.015 280;
+        --input: 0.30 0.015 280;
+        --ring: 0.70 0.015 70;
+        --chart-1: 0.65 0.02 280;
+        --chart-2: 0.60 0.018 20;
+        --chart-3: 0.75 0.015 70;
+        --chart-4: 0.50 0.012 280;
+        --chart-5: 0.80 0.02 90;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        letter-spacing: -0.01em;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 400;
+        letter-spacing: 0.02em;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}
